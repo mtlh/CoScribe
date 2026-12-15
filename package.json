@@ -2,30 +2,29 @@
   "name": "example-basic",
   "type": "module",
   "scripts": {
-    "dev": "vinxi dev",
-    "build": "vinxi build",
-    "start": "vinxi start",
-    "version": "vinxi version"
+    "dev": "vite",
+    "build": "vite build",
+    "start": "vite preview",
+    "preview": "vite preview"
   },
   "dependencies": {
-    "@libsql/client": "^0.5.6",
-    "@solidjs/meta": "^0.29.4",
-    "@solidjs/router": "^0.13.3",
-    "@solidjs/start": "^1.0.0",
-    "@types/node": "^20.14.10",
-    "bcrypt": "^5.1.1",
-    "crypto": "^1.0.1",
-    "dotenv": "^16.4.5",
-    "pusher": "^5.2.0",
-    "solid-js": "^1.8.17",
-    "vinxi": "^0.3.11"
+    "@libsql/client": "^0.18.0",
+    "@solidjs/meta": "^0.29.8",
+    "@solidjs/router": "^0.16.3",
+    "pusher": "^5.3.4",
+    "solid-js": "^1.9.21"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=24"
   },
   "devDependencies": {
-    "autoprefixer": "^10.4.19",
-    "postcss": "^8.4.38",
-    "tailwindcss": "^3.4.3"
+    "@solidjs/start": "^2.2.5",
+    "@types/node": "^24.0.0",
+    "autoprefixer": "^10.4.21",
+    "nitro": "3.0.261211-rc",
+    "postcss": "^8.5.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.4"
   }
 }
